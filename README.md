@@ -75,7 +75,7 @@ Python (limpieza de datos, construcción del panel y estimación).
 
 ## Documento completo
 
-https://github.com/Altroud-01/Tesis-Politica-Monetaria/blob/d0522f5a7ae2efb60de2b89ba56e099b640def09/tesis_es.pdf
+[Tesis de Maestría.pdf](https://github.com/Altroud-01/Tesis-Politica-Monetaria/blob/d0522f5a7ae2efb60de2b89ba56e099b640def09/tesis_es.pdf)
 
 ---
 
